@@ -1,4 +1,4 @@
-function limpiarTexto(texto) {
+﻿function limpiarTexto(texto) {
     if (!texto) return ""; // Por si llega algún texto vacío
     return texto
         .toLowerCase() // 1. Pasa todo a minúsculas
@@ -868,6 +868,21 @@ window.canciones = {
         "Solo Tú": { ruta: "meditacion/solo-tu.html", tono: "SOL", capo: 1 },
         "Esperanza": { ruta: "meditacion/esperanza.html", tono: "SOL", capo: 3 }
     },
+    "Amor hecho niño": {
+        "Cómo caminar de nuevo": { ruta: "amor-hecho-niño/como-caminar-de-nuevo.html", tono: "MI", capo: 3 },
+        "Amor hecho niño": { ruta: "amor-hecho-niño/amor-hecho-niño.html", tono: "SOL", capo: 0 },
+        "María de mi santuario": { ruta: "amor-hecho-niño/maria-de-mi-santuario.html", tono: "RE", capo: 2 },
+        "Amigo del alma": { ruta: "amor-hecho-niño/amigo-del-alma.html", tono: "LA", capo: 0 },
+        "Te lo ofrezco todo": { ruta: "amor-hecho-niño/te-lo-ofrezco-todo.html", tono: "MI", capo: 4 },
+        "Luz de María": { ruta: "amor-hecho-niño/luz-de-maria.html", tono: "LA", capo: 0 },
+        "Oración": { ruta: "amor-hecho-niño/oracion.html", tono: "DO", capo: 0 },
+        "Ha resucitado": { ruta: "amor-hecho-niño/ha-resucitado.html", tono: "SOL", capo: 3 },
+        "Tierna Madre fiel": { ruta: "amor-hecho-niño/tierna-madre-fiel.html", tono: "MI", capo: 1 },
+        "Eres bueno": { ruta: "amor-hecho-niño/eres-bueno.html", tono: "LA", capo: 0 },
+        "Todo tuyo soy": { ruta: "amor-hecho-niño/todo-tuyo-soy.html", tono: "RE", capo: 0 },
+        "Sobre la última estrella": { ruta: "amor-hecho-niño/sobre-la-ultima-estrella.html", tono: "SOL", capo: 2 },
+        "Compañera de mi vida": { ruta: "amor-hecho-niño/compañera-de-mi-vida.html", tono: "MI", capo: 0 }
+    },
     "Él me amó primero": {
         "Transformación en Pentecostes": { ruta: "meditacion/transformacion-en-pentecostes.html", tono: "MI", capo: 0 },
         "Abrazo de Padre": {ruta:"jf/abrazo-de-padre.html", tono: "DO", capo: 1 },
@@ -881,7 +896,290 @@ window.canciones = {
         "María de la Alianza": { ruta: "salida/maria-de-la-alianza.html", tono: "SOL", capo: 1 },
         "La de siempre": { ruta: "salida/la-de-siempre.html", tono: "MI", capo: 0 },
         "Misioneros": { ruta: "salida/misioneros.html", tono: "LA", capo: 0 },
-    }
+    },
+    "Construyamos la historia de esta tierra, Vol. I": {
+        "Celebremos": { ruta: "entrada/celebremos.html", tono: "DO", capo: 0 },
+        "Consagrados a Ti": { ruta: "construyamos-la-historia-de-esta-tierra-vol-1/consagrados-a-ti.html", tono: "LA", capo: 2 },
+        "Sagrado corazón de Jesús": { ruta: "construyamos-la-historia-de-esta-tierra-vol-1/sagrado-corazon-de-jesus.html", tono: "SOL", capo: 0 },
+        "Canción al corazón de Jesús": { ruta: "construyamos-la-historia-de-esta-tierra-vol-1/cancion-al-corazon-de-jesus.html", tono: "RE", capo: 2 },
+        "Hoy Señor vengo ante Ti": { ruta: "construyamos-la-historia-de-esta-tierra-vol-1/hoy-señor-vengo-ante-ti.html", tono: "RE", capo: 3 },
+        "Venid a mí": { ruta: "quiero-construirte-una-casa-señor/venid-a-mi.html", tono: "LA", capo: 3 },
+        "Estás dentro de mí": { ruta: "tierra-nueva-de-la-trinidad/estas-dentro-de-mi.html", tono: "LA", capo: 0 },
+        "Dejate": { ruta: "comunion/dejate.html", tono: "DO", capo: 0 },
+        "Es el Señor": { ruta: "como-un-niño/es-el-señor.html", tono: "MI", capo: 0 },
+        "Milagro de amor": { ruta: "meditacion/milagro-de-amor.html", tono: "SOL", capo: 2 },
+        "Ven Espíritu Divino": { ruta: "espiritu-santo/ven-espiritu-divino.html", tono: "DO", capo: 0 },
+        "Madre del amor": { ruta: "construyamos-la-historia-de-esta-tierra-vol-1/madre-del-amor.html", tono: "LA", capo: 0 },
+        "María (Servus Mariae)": { ruta: "marianos/maria-servus-mariae.html", tono: "SOL", capo: 0 },
+        "Dios te salve": { ruta: "salida/dios-te-salve.html", tono: "SOL", capo: 0 },
+        "Maravillas hizo en mi": { ruta: "meditacion/maravillas-hizo-en-mi.html", tono: "DO", capo: 0 },
+        "Estamos aquí": { ruta: "comunion/estamos-aqui.html", tono: "MI", capo: 0 },
+        "Himno de la Gran Misión U.C.": { ruta: "construyamos-la-historia-de-esta-tierra-vol-1/himno-de-la-gran-mision-uc.html", tono: "SOL", capo: 0 },
+        "Himno Misión País": { ruta: "construyamos-la-historia-de-esta-tierra-vol-1/himno-mision-pais.html", tono: "RE", capo: 0 },
+    },
+    "En el alma de Chile, Vol. II": {
+        "Himno Misión País": { ruta: "construyamos-la-historia-de-esta-tierra-vol-1/himno-mision-pais.html", tono: "RE", capo: 0 },
+        "Hasta que el mundo arda por Él": { ruta: "comunion/hasta-que-el-mundo-arda-por-el.html", tono: "SOL", capo: 0 },
+        "Vamos al Padre": { ruta: "en-el-alma-de-chile-vol-2/vamos-al-padre.html", tono: "RE", capo: 0 },
+        "La entrega": { ruta: "en-el-alma-de-chile-vol-2/la-entrega.html", tono: "SOL", capo: 2 },
+        "Confiados en Cristo": { ruta: "en-el-alma-de-chile-vol-2/confiados-en-cristo.html", tono: "SOL", capo: 0 },
+        "Volver a nacer": { ruta: "en-el-alma-de-chile-vol-2/volver-a-nacer.html", tono: "LA", capo: 0 },
+        "Siembra": { ruta: "en-el-alma-de-chile-vol-2/siembra.html", tono: "LA", capo: 0 },
+        "Ven, Jesús de Narazet": { ruta: "comunion/ven-jesus-de-nazareth.html", tono: "RE", capo: 2 },
+        "Santa María": { ruta: "en-el-alma-de-chile-vol-2/santa-maria.html", tono: "DO", capo: 0 },
+        "Hoy creemos": { ruta: "en-el-alma-de-chile-vol-2/hoy-creemos.html", tono: "RE", capo: 0 },
+        "Canto al Padre Dios": { ruta: "en-el-alma-de-chile-vol-2/canto-al-padre-dios.html", tono: "DO", capo: 0 },
+        "Señor ten piedad": { ruta: "en-el-alma-de-chile-vol-2/señor-ten-piedad.html", tono: "DO", capo: 0 },
+        "Gloria al Señor": { ruta: "en-el-alma-de-chile-vol-2/gloria-al-señor.html", tono: "LA", capo: 0 },
+        "Aleluya": { ruta: "en-el-alma-de-chile-vol-2/aleluya.html", tono: "SOL", capo: 0 },
+        "Bendito seas Señor": { ruta: "en-el-alma-de-chile-vol-2/bendito-seas-señor.html", tono: "RE", capo: 0 },
+        "Santo": { ruta: "en-el-alma-de-chile-vol-2/santo.html", tono: "LA", capo: 0 },
+        "Cordero de Dios": { ruta: "en-el-alma-de-chile-vol-2/cordero-de-dios.html", tono: "SOL", capo: 2 },
+        "María Virgen del Carmen": { ruta: "en-el-alma-de-chile-vol-2/maria-virgen-del-carmen.html", tono: "LA", capo: 0 },
+    },
+    "Chile te canta María, Vol. III": {
+        "El mensaje de Gabriel": { ruta: "chile-te-canta-maria-vol-3/el-mensaje-de-gabriel.html", tono: "LA", capo: 0 },
+        "El saludo de María": { ruta: "chile-te-canta-maria-vol-3/el-saludo-de-maria.html", tono: "SOL", capo: 0 },
+        "Canto a la primera noche": { ruta: "chile-te-canta-maria-vol-3/canto-a-la-primera-noche.html", tono: "SOL", capo: 2 },
+        "Jesús en el templo": { ruta: "chile-te-canta-maria-vol-3/jesus-en-el-templo.html", tono: "LA", capo: 0 },
+        "¿No sabéis quien soy?": { ruta: "chile-te-canta-maria-vol-3/no-sabeis-quien-soy.html", tono: "LA", capo: 0 },
+        "La renovación": { ruta: "chile-te-canta-maria-vol-3/la-renovacion.html", tono: "MI", capo: 2 },
+        "Tarde de luz en Caná": { ruta: "chile-te-canta-maria-vol-3/tarde-de-luz-en-cana.html", tono: "DO", capo: 0 },
+        "Anuncio del reino": { ruta: "chile-te-canta-maria-vol-3/anuncio-del-reino.html", tono: "SOL", capo: 0 },
+        "Como un sol": { ruta: "chile-te-canta-maria-vol-3/como-un-sol.html", tono: "LA", capo: 0 },
+        "Te haces presente en mí": { ruta: "chile-te-canta-maria-vol-3/te-haces-presente-en-mi.html", tono: "SOL", capo: 0 },
+        "Aquí estoy": { ruta: "chile-te-canta-maria-vol-3/aqui-estoy.html", tono: "SOL", capo: 0 },
+        "La flagelación": { ruta: "chile-te-canta-maria-vol-3/la-flagelacion.html", tono: "SOL", capo: 2 },
+        "Salve Rey": { ruta: "chile-te-canta-maria-vol-3/salve-rey.html", tono: "SOL", capo: 0 },
+        "Que no caiga la cruz": { ruta: "chile-te-canta-maria-vol-3/que-no-caiga-la-cruz.html", tono: "FA", capo: 0 },
+        "Frente a ti Jesús": { ruta: "chile-te-canta-maria-vol-3/frente-a-ti-jesus.html", tono: "MI", capo: 0 },
+        "Señor mío y Dios mío": { ruta: "chile-te-canta-maria-vol-3/señor-mio-y-dios-mio.html", tono: "LA", capo: 0 },
+        "Canto del apóstol a la ascensión del Señor": { ruta: "chile-te-canta-maria-vol-3/canto-del-apostol-a-la-ascension-del-señor.html", tono: "SOL", capo: 0 },
+        "Pentecostés": { ruta: "chile-te-canta-maria-vol-3/pentecostes.html", tono: "SOL", capo: 0 },
+        "Alégrate una vez más": { ruta: "chile-te-canta-maria-vol-3/alegrate-una-vez-mas.html", tono: "LA", capo: 0 },
+        "Vuelve María": { ruta: "chile-te-canta-maria-vol-3/vuelve-maria.html", tono: "RE", capo: 0 },
+    },
+    "En buena tierra, Vol. IV": {
+        "Ven Jesús": { ruta: "en-buena-tierra-vol-4/ven-jesus.html", tono: "DO", capo: 0 },
+        "Despertar": { ruta: "en-buena-tierra-vol-4/despertar.html", tono: "DO", capo: 0 },
+        "La voz del mar": { ruta: "en-buena-tierra-vol-4/la-voz-del-mar.html", tono: "LA", capo: 0 },
+        "Sin Ti": { ruta: "en-buena-tierra-vol-4/sin-ti.html", tono: "LA", capo: 2 },
+        "Tómanos Señor": { ruta: "en-buena-tierra-vol-4/tomanos-señor.html", tono: "DO", capo: 0 },
+        "Ven y sígueme": { ruta: "en-buena-tierra-vol-4/ven-y-sigueme.html", tono: "SOL", capo: 0 },
+        "De qué me sirve": { ruta: "en-buena-tierra-vol-4/de-que-me-sirve.html", tono: "MI", capo: 0 },
+        "Oh Señor": { ruta: "en-buena-tierra-vol-4/oh-señor.html", tono: "RE", capo: 2 },
+        "Humilde corazón": { ruta: "en-buena-tierra-vol-4/humilde-corazon.html", tono: "SOL", capo: 0 },
+        "Canción a Jesús resucitado": { ruta: "en-buena-tierra-vol-4/cancion-a-jesus-resucitado.html", tono: "SOL", capo: 0 },
+        "A tu encuentro": { ruta: "en-buena-tierra-vol-4/a-tu-encuentro.html", tono: "LA", capo: 2 },
+        "Tu voluntad": { ruta: "en-buena-tierra-vol-4/tu-voluntad.html", tono: "LA", capo: 0 },
+        "En tus manos": { ruta: "en-buena-tierra-vol-4/en-tus-manos.html", tono: "SOL", capo: 3 },
+        "Sígueme": { ruta: "en-buena-tierra-vol-4/sigueme.html", tono: "SOL", capo: 0 },
+    },
+    "Nuestro encuentro con Jesús, Vol. V": {
+        "Himno de alabanza": { ruta: "nuestro-encuentro-con-jesus-vol-5/himno-de-alabanza.html", tono: "DO", capo: 0 },
+        "Mar adentro II": { ruta: "nuestro-encuentro-con-jesus-vol-5/mar-adentro.html", tono: "RE", capo: 0 },
+        "Oración": { ruta: "nuestro-encuentro-con-jesus-vol-5/oracion.html", tono: "SOL", capo: 0 },
+        "Llévame": { ruta: "nuestro-encuentro-con-jesus-vol-5/llevame.html", tono: "LA", capo: 0 },
+        "Aquellas palabras": { ruta: "nuestro-encuentro-con-jesus-vol-5/aquellas-palabras.html", tono: "RE", capo: 0 },
+        "A mi lado": { ruta: "nuestro-encuentro-con-jesus-vol-5/a-mi-lado.html", tono: "SOL", capo: 3 },
+        "Felipe y el etíope": { ruta: "nuestro-encuentro-con-jesus-vol-5/felipe-y-el-etiope.html", tono: "MI", capo: 0 },
+        "Volver a empezar": { ruta: "nuestro-encuentro-con-jesus-vol-5/volver-a-empezar.html", tono: "RE", capo: 0 },
+        "Rostros": { ruta: "nuestro-encuentro-con-jesus-vol-5/rostros.html", tono: "LA", capo: 0 },
+        "Encuéntrame": { ruta: "nuestro-encuentro-con-jesus-vol-5/encuentrame.html", tono: "SOL", capo: 3 },
+        "Renacer": { ruta: "nuestro-encuentro-con-jesus-vol-5/renacer.html", tono: "SOL", capo: 0 },
+        "Tal como eres": { ruta: "nuestro-encuentro-con-jesus-vol-5/tal-como-eres.html", tono: "DO", capo: 0 },
+        "Quédate en mi": { ruta: "nuestro-encuentro-con-jesus-vol-5/quedate-en-mi.html", tono: "LA", capo: 2 },
+        "Entregando el corazón": { ruta: "nuestro-encuentro-con-jesus-vol-5/entregando-el-corazon.html", tono: "MI", capo: 0 },
+        "Vamos a tu encuentro": { ruta: "nuestro-encuentro-con-jesus-vol-5/vamos-a-tu-encuentro.html", tono: "LA", capo: 0 },
+        "Zaqueo": { ruta: "nuestro-encuentro-con-jesus-vol-5/zaqueo.html", tono: "LA", capo: 0 },
+        "Vamos cantando": { ruta: "nuestro-encuentro-con-jesus-vol-5/vamos-cantando.html", tono: "LA", capo: 0 },
+        "Himno Misión País": { ruta: "construyamos-la-historia-de-esta-tierra-vol-1/himno-mision-pais.html", tono: "RE", capo: 0 },
+    },
+    "Por Cristo, con Él y en Él, Vol. VI": {
+        "Vamos a la casa del Señor": { ruta: "por-cristo-con-el-y-en-el-vol-6/vamos-a-la-casa-del-señor.html", tono: "DO", capo: 0 },
+        "Entremos con gozo": { ruta: "por-cristo-con-el-y-en-el-vol-6/entremos-con-gozo.html", tono: "RE", capo: 0 },
+        "Ven Espíritu Creador": { ruta: "por-cristo-con-el-y-en-el-vol-6/ven-espiritu-creador.html", tono: "DO", capo: 3 },
+        "Señor ten piedad VI": { ruta: "por-cristo-con-el-y-en-el-vol-6/señor-ten-piedad.html", tono: "DO", capo: 3 },
+        "Señor ten piedad VII": { ruta: "por-cristo-con-el-y-en-el-vol-6/señor-ten-piedad-2.html", tono: "DO", capo: 3 },
+        "Gloria": { ruta: "por-cristo-con-el-y-en-el-vol-6/gloria.html", tono: "LA", capo: 0 },
+        "Gloria a Dios I": { ruta: "por-cristo-con-el-y-en-el-vol-6/gloria-a-dios.html", tono: "RE", capo: 1 },
+        "Aleluya VII": { ruta: "por-cristo-con-el-y-en-el-vol-6/aleluya.html", tono: "SOL", capo: 0 },
+        "Aleluya VI": { ruta: "por-cristo-con-el-y-en-el-vol-6/aleluya-2.html", tono: "DO", capo: 3 },
+        "Bendito Seas": { ruta: "por-cristo-con-el-y-en-el-vol-6/bendito-seas.html", tono: "SOL", capo: 3 },
+        "Oh Buen Señor": { ruta: "por-cristo-con-el-y-en-el-vol-6/oh-buen-señor.html", tono: "MI", capo: 3 },
+        "Santo de Gloria": { ruta: "por-cristo-con-el-y-en-el-vol-6/santo-de-gloria.html", tono: "LA", capo: 0 },
+        "Santo V": { ruta: "por-cristo-con-el-y-en-el-vol-6/santo.html", tono: "LA", capo: 1 },
+        "Cordero de Dios VI": { ruta: "por-cristo-con-el-y-en-el-vol-6/cordero-de-dios.html", tono: "DO", capo: 0 },
+        "Cordero de Dios VII": { ruta: "por-cristo-con-el-y-en-el-vol-6/cordero-de-dios-2.html", tono: "SOL", capo: 0 },
+        "Mi Cristo Bendito": { ruta: "por-cristo-con-el-y-en-el-vol-6/mi-cristo-bendito.html", tono: "DO", capo: 0 },
+        "Pan del Cielo": { ruta: "por-cristo-con-el-y-en-el-vol-6/pan-del-cielo.html", tono: "SOL", capo: 3 },
+        "Camino, verdad y vida": { ruta: "comunion/camino-verdad-y-vida.html", tono: "DO", capo: 0 },
+        "Asunción de María al Cielo": { ruta: "por-cristo-con-el-y-en-el-vol-6/asuncion-de-maria-al-cielo.html", tono: "LA", capo: 0 },
+        "Eres el alma de mi alma": { ruta: "por-cristo-con-el-y-en-el-vol-6/eres-el-alma-de-mi-alma.html", tono: "SOL", capo: 0 },
+        "Ave María II": { ruta: "por-cristo-con-el-y-en-el-vol-6/ave-maria.html", tono: "DO", capo: 0 },
+        "Ven y reina, Madre de Dios": { ruta: "salida/ven-y-reina-madre-de-dios.html", tono: "DO", capo: 3 },
+    },
+    "La riqueza de Chile, nuestro canto para Dios, Vol. VII": {
+        "Señor a ti clamamos": { ruta: "la-riqueza-de-chile-nuestro-canto-para-dios-vol-7/señor-a-ti-clamamos.html", tono: "RE", capo: 4 },
+        "Padre nuestro recibid": { ruta: "la-riqueza-de-chile-nuestro-canto-para-dios-vol-7/padre-nuestro-recibid.html", tono: "DO", capo: 0 },
+        "Señor Dios y Padre nuestro": { ruta: "la-riqueza-de-chile-nuestro-canto-para-dios-vol-7/señor-dios-y-padre-nuestro.html", tono: "DO", capo: 3 },
+        "Yo soy el Pan de Vida": { ruta: "la-riqueza-de-chile-nuestro-canto-para-dios-vol-7/yo-soy-el-pan-de-vida.html", tono: "SOL", capo: 2 },
+        "Oh santísima": { ruta: "la-riqueza-de-chile-nuestro-canto-para-dios-vol-7/oh-santisima.html", tono: "DO", capo: 0 },
+        "Tú has venido, Tú volverás": { ruta: "la-riqueza-de-chile-nuestro-canto-para-dios-vol-7/tu-has-venido-tu-volveras.html", tono: "RE", capo: 2 },
+        "Cantemos al amor de los amores": { ruta: "la-riqueza-de-chile-nuestro-canto-para-dios-vol-7/cantemos-al-amor-de-los-amores.html", tono: "RE", capo: 0 },
+        "Jesús en ti confío": { ruta: "berit-1/jesus-en-ti-confio.html", tono: "RE", capo: 1 },
+        "Venid y vamos todos": { ruta: "la-riqueza-de-chile-nuestro-canto-para-dios-vol-7/venid-y-vamos-todos.html", tono: "LA", capo: 0 },
+        "Recibe oh Dios": { ruta: "la-riqueza-de-chile-nuestro-canto-para-dios-vol-7/recibe-oh-dios.html", tono: "DO", capo: 2 },
+        "Espera, mi Señor crucificado": { ruta: "la-riqueza-de-chile-nuestro-canto-para-dios-vol-7/espera-mi-señor-crucificado.html", tono: "DO", capo: 0 },
+        "Oh María, Madre mía": { ruta: "la-riqueza-de-chile-nuestro-canto-para-dios-vol-7/oh-maria-madre-mia.html", tono: "RE", capo: 0 },
+        "Señor, Tú eres nuestro Pan": { ruta: "la-riqueza-de-chile-nuestro-canto-para-dios-vol-7/señor-tu-eres-nuestro-pan.html", tono: "MI", capo: 0 },
+        "Éste es el día en que actuó el Señor (Salmo 118)": { ruta: "la-riqueza-de-chile-nuestro-canto-para-dios-vol-7/este-es-el-dia-en-que-actuo-el-señor.html", tono: "RE", capo: 0 },
+        "Bendigamos al Señor": { ruta: "la-riqueza-de-chile-nuestro-canto-para-dios-vol-7/bendigamos-al-señor.html", tono: "DO", capo: 0 },
+        "Un día la veré": { ruta: "la-riqueza-de-chile-nuestro-canto-para-dios-vol-7/un-dia-la-vere.html", tono: "DO", capo: 0 },
+        "Virgen del Carmen bella": { ruta: "la-riqueza-de-chile-nuestro-canto-para-dios-vol-7/virgen-del-carmen-bella.html", tono: "DO", capo: 2 },
+    },
+    "Grandes Éxitos, Vol. VIII": {
+        "Himno Misión País": { ruta: "construyamos-la-historia-de-esta-tierra-vol-1/himno-mision-pais.html", tono: "RE", capo: 0 },
+        "Despertar": { ruta: "en-buena-tierra-vol-4/despertar.html", tono: "DO", capo: 0 },
+        "Hasta que el mundo arda por Él": { ruta: "comunion/hasta-que-el-mundo-arda-por-el.html", tono: "SOL", capo: 0 },
+        "El mensaje de Gabriel": { ruta: "chile-te-canta-maria-vol-3/el-mensaje-de-gabriel.html", tono: "LA", capo: 0 },
+        "Siembra": { ruta: "en-el-alma-de-chile-vol-2/siembra.html", tono: "LA", capo: 0 },
+        "Encuéntrame": { ruta: "nuestro-encuentro-con-jesus-vol-5/encuentrame.html", tono: "SOL", capo: 3 },
+        "Camino, verdad y vida": { ruta: "comunion/camino-verdad-y-vida.html", tono: "DO", capo: 0 },
+        "Bendito seas Señor": { ruta: "en-el-alma-de-chile-vol-2/bendito-seas-señor.html", tono: "RE", capo: 0 },
+        "María (Servus Mariae)": { ruta: "marianos/maria-servus-mariae.html", tono: "SOL", capo: 0 },
+        "En tus manos": { ruta: "en-buena-tierra-vol-4/en-tus-manos.html", tono: "SOL", capo: 3 },
+        "Señor mío y Dios mío": { ruta: "chile-te-canta-maria-vol-3/señor-mio-y-dios-mio.html", tono: "LA", capo: 0 },
+        "Frente a ti Jesús": { ruta: "chile-te-canta-maria-vol-3/frente-a-ti-jesus.html", tono: "MI", capo: 0 },
+        "Sin Ti": { ruta: "en-buena-tierra-vol-4/sin-ti.html", tono: "LA", capo: 2 },
+        "Es el Señor": { ruta: "como-un-niño/es-el-señor.html", tono: "MI", capo: 0 },
+        "Mar adentro II": { ruta: "nuestro-encuentro-con-jesus-vol-5/mar-adentro.html", tono: "RE", capo: 0 },
+        "Consagrados a Ti": { ruta: "construyamos-la-historia-de-esta-tierra-vol-1/consagrados-a-ti.html", tono: "LA", capo: 2 },
+        "Te haces presente en mí": { ruta: "chile-te-canta-maria-vol-3/te-haces-presente-en-mi.html", tono: "SOL", capo: 0 },
+        "Santa María": { ruta: "en-el-alma-de-chile-vol-2/santa-maria.html", tono: "DO", capo: 0 },
+        "Tal como eres": { ruta: "nuestro-encuentro-con-jesus-vol-5/tal-como-eres.html", tono: "DO", capo: 0 },
+        "Hoy creemos": { ruta: "en-el-alma-de-chile-vol-2/hoy-creemos.html", tono: "RE", capo: 0 },
+        "Ven y reina, Madre de Dios": { ruta: "salida/ven-y-reina-madre-de-dios.html", tono: "DO", capo: 3 },
+        "La flagelación": { ruta: "chile-te-canta-maria-vol-3/la-flagelacion.html", tono: "SOL", capo: 2 },
+        "Confiados en Cristo": { ruta: "en-el-alma-de-chile-vol-2/confiados-en-cristo.html", tono: "SOL", capo: 0 },
+        "Pentecostés": { ruta: "chile-te-canta-maria-vol-3/pentecostes.html", tono: "SOL", capo: 0 },
+        "Humilde corazón": { ruta: "en-buena-tierra-vol-4/humilde-corazon.html", tono: "SOL", capo: 0 },
+        "Jesús en el templo": { ruta: "chile-te-canta-maria-vol-3/jesus-en-el-templo.html", tono: "LA", capo: 0 },
+        "Ven, Jesús de Narazet": { ruta: "comunion/ven-jesus-de-nazareth.html", tono: "RE", capo: 2 },
+        "Zaqueo": { ruta: "nuestro-encuentro-con-jesus-vol-5/zaqueo.html", tono: "LA", capo: 0 },
+        "Quédate en mi": { ruta: "nuestro-encuentro-con-jesus-vol-5/quedate-en-mi.html", tono: "LA", capo: 2 },
+        "Celebremos": { ruta: "entrada/celebremos.html", tono: "DO", capo: 0 },
+    },
+    "Bajo tu amparo, Vol. IX": {
+        "Vamos al encuentro con Cristo": { ruta: "bajo-tu-amparo-vol-9/vamos-al-encuentro-con-cristo.html", tono: "RE", capo: 0 },
+        "Bajo tu amparo": { ruta: "bajo-tu-amparo-vol-9/bajo-tu-amparo.html", tono: "DO", capo: 3 },
+        "No os preocupeis": { ruta: "meditacion/no-os-preocupeis.html", tono: "SOL", capo: 0 },
+        "Oración de Santa Ángela de Mérici": { ruta: "bajo-tu-amparo-vol-9/oracion-de-santa-angela-de-merici.html", tono: "SOL", capo: 1 },
+        "Virgen Madre de nuestro Dios": { ruta: "bajo-tu-amparo-vol-9/virgen-madre-de-nuestro-dios.html", tono: "SOL", capo: 4 },
+        "La Samaritana": { ruta: "bajo-tu-amparo-vol-9/la-samaritana.html", tono: "RE", capo: 1 },
+        "Perseverar": { ruta: "bajo-tu-amparo-vol-9/perseverar.html", tono: "SOL", capo: 3 },
+        "Escucha María, Madre mía": { ruta: "bajo-tu-amparo-vol-9/escucha-maria-madre-mia.html", tono: "SOL", capo: 2 },
+        "Ven II": { ruta: "bajo-tu-amparo-vol-9/ven.html", tono: "DO", capo: 2 },
+        "Y la Palabra se hizo carne": { ruta: "bajo-tu-amparo-vol-9/y-la-palabra-se-hizo-carne.html", tono: "DO", capo: 2 },
+        "Alégrate María": { ruta: "bajo-tu-amparo-vol-9/alegrate-maria.html", tono: "SOL", capo: 0 },
+        "Ampárame": { ruta: "bajo-tu-amparo-vol-9/amparame.html", tono: "RE", capo: 0 },
+        "Salmo 3 (Lévantate, Señor, Sálvame)": { ruta: "bajo-tu-amparo-vol-9/salmo-3.html", tono: "DO", capo: 3 },
+        "Oh glorioso San José": { ruta: "bajo-tu-amparo-vol-9/oh-glorioso-san-jose.html", tono: "DO", capo: 2 },
+        "Salmo 91 (Tú que habitas)": { ruta: "bajo-tu-amparo-vol-9/salmo-91.html", tono: "LA", capo: 0 },
+        "Jesús, mi alegría": { ruta: "bajo-tu-amparo-vol-9/jesus-mi-alegria.html", tono: "RE", capo: 0 },
+        "Tomad Señor": { ruta: "bajo-tu-amparo-vol-9/tomad-señor.html", tono: "SOL", capo: 0 },
+        "La Iglesia hoy se alegra": { ruta: "bajo-tu-amparo-vol-9/la-iglesia-hoy-se-alegra.html", tono: "SOL", capo: 5 },
+        "Himno Misión de Vida": { ruta: "bajo-tu-amparo-vol-9/himno-mision-de-vida.html", tono: "RE", capo: 0 },
+    },
+    "Mar Adentro, Vol. X": {
+        "Mar adentro": { ruta: "como-un-niño/mar-adentro-cun.html", tono: "RE", capo: 2 },
+        "Presente, Vivo y Real": { ruta: "mar-adentro-vol-10/presente-vivo-y-real.html", tono: "DO", capo: 3 },
+        "Abramos las Puertas": { ruta: "mar-adentro-vol-10/abramos-las-puertas.html", tono: "RE", capo: 0 },
+        "Aleluya VIII": { ruta: "mar-adentro-vol-10/aleluya.html", tono: "DO", capo: 3 },
+        "Canto de Pedro": { ruta: "mar-adentro-vol-10/canto-de-pedro.html", tono: "RE", capo: 0 },
+        "Silencio en Cruz": { ruta: "mar-adentro-vol-10/silencio-en-cruz.html", tono: "DO", capo: 0 },
+        "Cordero de Dios VIII": { ruta: "mar-adentro-vol-10/cordero-de-dios.html", tono: "DO", capo: 0 },
+        "Lázaro": { ruta: "como-un-niño/lazaro.html", tono: "RE", capo: 2 },
+        "Cuando Nos Hemos Encontrado": { ruta: "mar-adentro-vol-10/cuando-nos-hemos-encontrado.html", tono: "MI", capo: 0 },
+        "Corazón de Amor": { ruta: "mar-adentro-vol-10/corazon-de-amor.html", tono: "SOL", capo: 0 },
+        "Aquí Estoy II": { ruta: "mar-adentro-vol-10/aqui-estoy-2.html", tono: "LA", capo: 0 },
+        "La Vid Verdadera": { ruta: "mar-adentro-vol-10/la-vid-verdadera.html", tono: "SOL", capo: 0 },
+        "Acordaos": { ruta: "mar-adentro-vol-10/acordaos.html", tono: "DO", capo: 2 },
+    },
+    "Sin Fronteras, Vol. XI": {
+        "Qué quieres de mí": { ruta: "sin-fronteras-vol-11/que-quieres-de-mi.html", tono: "SOL", capo: 0 },
+        "Ven Espíritu": { ruta: "sin-fronteras-vol-11/ven-espiritu.html", tono: "RE", capo: 3 },
+        "La visitación": { ruta: "sin-fronteras-vol-11/la-visitacion.html", tono: "SOL", capo: 2 },
+        "Buen Jesús": { ruta: "sin-fronteras-vol-11/buen-jesus.html", tono: "RE", capo: 3 },
+        "Por amor": { ruta: "sin-fronteras-vol-11/por-amor.html", tono: "SOL", capo: 0 },
+        "Canción de Santa Elena": { ruta: "sin-fronteras-vol-11/cancion-de-santa-elena.html", tono: "LA", capo: 0 },
+        "Oh María, puerta de la fe": { ruta: "sin-fronteras-vol-11/oh-maria-puerta-de-la-fe.html", tono: "RE", capo: 3 },
+        "Pastor fiel": { ruta: "sin-fronteras-vol-11/pastor-fiel.html", tono: "LA", capo: 3 },
+        "Llévame a Él": { ruta: "sin-fronteras-vol-11/llevame-a-el.html", tono: "RE", capo: 3 },
+        "Eres Tú": { ruta: "sin-fronteras-vol-11/eres-tu.html", tono: "LA", capo: 1 },
+        "Si poco fue el amor": { ruta: "sin-fronteras-vol-11/si-poco-fue-el-amor.html", tono: "MI", capo: 0 },
+        "Fronteras": { ruta: "sin-fronteras-vol-11/fronteras.html", tono: "SOL", capo: 1 },
+    },
+    "Tras la Huella de Tu Paso, Vol. XII": {
+        "Himno Misión País": { ruta: "construyamos-la-historia-de-esta-tierra-vol-1/himno-mision-pais.html", tono: "RE", capo: 0 },
+        "A Jesús": { ruta: "tras-la-huella-de-tu-paso-vol-12/a-jesus.html", tono: "SOL", capo: 3 },
+        "Al servicio de aquel": { ruta: "comunion/al-servicio-de-aquel.html", tono: "SOL", capo: 0 },
+        "Subes al Cielo": { ruta: "tras-la-huella-de-tu-paso-vol-12/subes-al-cielo.html", tono: "DO", capo: 0 },
+        "Les Dejo la Paz": { ruta: "tras-la-huella-de-tu-paso-vol-12/les-dejo-la-paz.html", tono: "SOL", capo: 4 },
+        "Delante de la Cruz": { ruta: "tras-la-huella-de-tu-paso-vol-12/delante-de-la-cruz.html", tono: "LAm", capo: 2 },
+        "Cruz de Amor": { ruta: "tras-la-huella-de-tu-paso-vol-12/cruz-de-amor.html", tono: "LA", capo: 0 },
+        "Quiero, Madre": { ruta: "tras-la-huella-de-tu-paso-vol-12/quiero-madre.html", tono: "DO", capo: 0 },
+        "Vuelvo a Verte": { ruta: "tras-la-huella-de-tu-paso-vol-12/vuelvo-a-verte.html", tono: "LA", capo: 2 },
+        "Conmigo de Camino": { ruta: "tras-la-huella-de-tu-paso-vol-12/conmigo-de-camino.html", tono: "FA", capo: 0 },
+        "Toma Mi Vida, Señor": { ruta: "tras-la-huella-de-tu-paso-vol-12/toma-mi-vida-señor.html", tono: "LA", capo: 2 },
+        "Creemos en Ti": { ruta: "tras-la-huella-de-tu-paso-vol-12/creemos-en-ti.html", tono: "DO", capo: 0 },
+        "Una Nueva Esperanza": { ruta: "tras-la-huella-de-tu-paso-vol-12/una-nueva-esperanza.html", tono: "MI", capo: 0 },
+    },
+    "Ven y Verás, Vol. XV": {
+        "Ven y verás": { ruta: "meditacion/ven-y-veras.html", tono: "DO", capo: 0 },
+        "Cuenta la Historia": { ruta: "ven-y-veras-vol-15/cuenta-la-historia.html", tono: "MI", capo: 0 },
+        "Cómo Decirte, Señor": { ruta: "ven-y-veras-vol-15/como-decirte-señor.html", tono: "RE", capo: 0 },
+        "Resplandece en Mí": { ruta: "ven-y-veras-vol-15/resplandece-en-mi.html", tono: "LA", capo: 0 },
+        "Décimas de un Hijo Pródigo": { ruta: "ven-y-veras-vol-15/decimas-de-un-hijo-prodigo.html", tono: "LA", capo: 0 },
+        "Hoy Vengo a Tus Pies": { ruta: "ven-y-veras-vol-15/hoy-vengo-a-tus-pies.html", tono: "DO", capo: 0 },
+        "Aquí Estoy, Oh Señor": { ruta: "ven-y-veras-vol-15/aqui-estoy-oh-señor.html", tono: "RE", capo: 0 },
+        "Discípulo Amado": { ruta: "ven-y-veras-vol-15/discipulo-amado.html", tono: "SOL", capo: 0 },
+        "Oración de confianza": { ruta: "meditacion/oracion-de-confianza.html", tono: "DO", capo: 0 },
+        "Tu Sufrimiento": { ruta: "ven-y-veras-vol-15/tu-sufrimiento.html", tono: "SOL", capo: 0 },
+        "Hazme Instrumento": { ruta: "ven-y-veras-vol-15/hazme-instrumento.html", tono: "RE", capo: 0 },
+        "Pan Verdadero": { ruta: "ven-y-veras-vol-15/pan-verdadero.html", tono: "DO", capo: 0 },
+        "Buscando la Luz": { ruta: "ven-y-veras-vol-15/buscando-la-luz.html", tono: "RE", capo: 0 },
+        "La luz de Jesús": { ruta: "meditacion/la-luz-de-jesus.html", tono: "DO", capo: 0 },
+        "Himno Trabajo País": { ruta: "ven-y-veras-vol-15/himno-trabajo-pais.html", tono: "RE", capo: 0 },
+    },
+    "A Ti Te Digo: ¡Levántate!(Mc 5,41), Vol XVI": {
+        "Abrázame a Ti Jesús": { ruta: "a-ti-te-digo-levantate-vol-16/abrazame-a-ti-jesus.html", tono: "DO", capo: 2 },
+        "Dime Señor": { ruta: "a-ti-te-digo-levantate-vol-16/dime-señor.html", tono: "MI", capo: 0 },
+        "Mensaje de Jesús": { ruta: "a-ti-te-digo-levantate-vol-16/mensaje-de-jesus.html", tono: "SOL", capo: 0 },
+        "Jairo": { ruta: "a-ti-te-digo-levantate-vol-16/jairo.html", tono: "LA", capo: 3 },
+        "Aumenta Mi Fe": { ruta: "a-ti-te-digo-levantate-vol-16/aumenta-mi-fe.html", tono: "DO", capo: 0 },
+        "Siempre Estaré": { ruta: "a-ti-te-digo-levantate-vol-16/siempre-estare.html", tono: "DO", capo: 0 },
+        "Vivo en Él": { ruta: "a-ti-te-digo-levantate-vol-16/vivo-en-el.html", tono: "RE", capo: 0 },
+        "Mi Paz y Mi Consuelo": { ruta: "a-ti-te-digo-levantate-vol-16/mi-paz-y-mi-consuelo.html", tono: "LA", capo: 0 },
+        "Mi Confianza en Ti": { ruta: "a-ti-te-digo-levantate-vol-16/mi-confianza-en-ti.html", tono: "DO", capo: 0 },
+        "Vas Conmigo": { ruta: "a-ti-te-digo-levantate-vol-16/vas-conmigo.html", tono: "SOL", capo: 0 },
+        "Anclado en Ti": { ruta: "a-ti-te-digo-levantate-vol-16/anclado-en-ti.html", tono: "MI", capo: 1 },
+        "Cristo Mi Paz": { ruta: "a-ti-te-digo-levantate-vol-16/cristo-mi-paz.html", tono: "LA", capo: 1 },
+        "Hijo Alégrate": { ruta: "a-ti-te-digo-levantate-vol-16/hijo-alegrate.html", tono: "LA", capo: 0 },
+    },
+    "Permanezcan en Mi Amor (Jn 15,9), Vol XVII": {
+        "Regálanos": { ruta: "meditacion/regalanos.html", tono: "MI", capo: 2 },
+        "Vive Conmigo": { ruta: "permanezcan-en-mi-amor-vol-17/vive-conmigo.html", tono: "DO", capo: 0 },
+        "Él me miró": { ruta: "meditacion/el-me-miro.html", tono: "SOL", capo: 1 },
+        "La Barca y el Maestro": { ruta: "permanezcan-en-mi-amor-vol-17/la-barca-y-el-maestro.html", tono: "SOL", capo: 0 },
+        "Pasos de Amor": { ruta: "permanezcan-en-mi-amor-vol-17/pasos-de-amor.html", tono: "SOL", capo: 0 },
+        "Volver a Tu Paz": { ruta: "permanezcan-en-mi-amor-vol-17/volver-a-tu-paz.html", tono: "LA", capo: 0 },
+        "Huayno al Sagrado Corazón": { ruta: "permanezcan-en-mi-amor-vol-17/huayno-al-sagrado-corazon.html", tono: "DO", capo: 0 },
+        "Mi Historia de Salvación": { ruta: "permanezcan-en-mi-amor-vol-17/mi-historia-de-salvacion.html", tono: "MI", capo: 3 },
+        "Despierta Mi Alma": { ruta: "permanezcan-en-mi-amor-vol-17/despierta-mi-alma.html", tono: "SOL", capo: 3 },
+        "¿Quién Podrá Apartarnos de Su Amor?": { ruta: "permanezcan-en-mi-amor-vol-17/quien-podra-apartarnos-de-su-amor.html", tono: "FA", capo: 0 },
+        "María, Estrella del Mar": { ruta: "permanezcan-en-mi-amor-vol-17/maria-estrella-del-mar.html", tono: "SOL", capo: 0 },
+    },
 };
 
 // =============================================================================
@@ -1273,7 +1571,24 @@ window.canciones = {
 
         // Guardar el HTML base prístino antes de renderizar notas
         $(this).data("base-song-html", $(this).html());
+        $(this).data("transpose-fn", function(nuevaKey) {
+            transposeSong($this, nuevaKey);
+        });
     });
+  };
+
+  window.transponerElementoPre = function(preElement, claveDestino) {
+      if (!preElement) return;
+      var $el = $(preElement);
+      var fn = $el.data("transpose-fn");
+      if (typeof fn === "function") {
+          fn(claveDestino);
+      } else {
+          var $link = $el.prev('.transpose-keys').find('a').filter(function() {
+              return $(this).text().trim().toUpperCase() === claveDestino.trim().toUpperCase();
+          }).first();
+          if ($link.length) $link.trigger('click');
+      }
   };
   
   $.fn.transpose.defaults = { 
@@ -1850,6 +2165,7 @@ window.canciones = {
 // 2. ESTILOS GLOBALES (CSS)
 // =============================================================================
 document.addEventListener("DOMContentLoaded", function() {
+    var esPaginaPrograma = /programa-(full|acordes|texto)/i.test(window.location.pathname);
     const style = document.createElement('style');
     style.innerHTML = `
         @media (max-width: 768px) {
@@ -2326,11 +2642,38 @@ document.addEventListener("DOMContentLoaded", function() {
     });
 
     window.abrirModalImprimirCancion = function() {
+        var modalOpciones = document.getElementById("modal-imprimir-opciones");
+        if (modalOpciones) {
+            if (typeof window.abrirModalImprimir === "function") {
+                window.abrirModalImprimir();
+            } else {
+                modalOpciones.style.display = "flex";
+            }
+            return;
+        }
         var modal = document.getElementById("modal-imprimir-cancion");
-        if (modal) modal.style.display = "flex";
+        if (!modal) return;
+        var tituloModal = modal.querySelector("h5");
+        var textoBajada = modal.querySelector("p");
+        if (esPaginaPrograma) {
+            if (tituloModal) tituloModal.textContent = "🖨️ Imprimir / Descargar Repertorio";
+            if (textoBajada) textoBajada.textContent = "Elegí qué versión y formato preferís para descargar o imprimir el repertorio:";
+        } else {
+            if (tituloModal) tituloModal.textContent = "🖨️ Imprimir / Descargar Canción";
+            if (textoBajada) textoBajada.textContent = "Elegí qué versión y formato preferís para esta canción:";
+        }
+        modal.style.display = "flex";
     };
 
     window.cerrarModalImprimirCancion = function() {
+        var modalOpciones = document.getElementById("modal-imprimir-opciones");
+        if (modalOpciones) {
+            if (typeof window.cerrarModalImprimir === "function") {
+                window.cerrarModalImprimir();
+            } else {
+                modalOpciones.style.display = "none";
+            }
+        }
         var modal = document.getElementById("modal-imprimir-cancion");
         if (modal) modal.style.display = "none";
     };
@@ -2372,6 +2715,22 @@ document.addEventListener("DOMContentLoaded", function() {
 
     window.imprimirCancionPDF = function(tipo) {
         window.cerrarModalImprimirCancion();
+        if (esPaginaPrograma) {
+            if (tipo === 'acordes') {
+                if (window.location.pathname.indexOf('programa-acordes') !== -1) {
+                    window.print();
+                } else {
+                    window.open('programa-acordes.html?print=1', '_blank');
+                }
+            } else {
+                if (window.location.pathname.indexOf('programa-texto') !== -1) {
+                    window.print();
+                } else {
+                    window.open('programa-texto.html?print=1', '_blank');
+                }
+            }
+            return;
+        }
         var tituloCancion = (document.querySelector("h1") ? document.querySelector("h1").textContent : document.title.split("-")[0]).trim();
         var $pre = $('#letra');
         if ($pre.length === 0) return;
@@ -2442,7 +2801,152 @@ document.addEventListener("DOMContentLoaded", function() {
         }, 250);
     };
 
+    window.exportarRepertorioCompletoWord = async function(tipo) {
+        window.cerrarModalImprimirCancion();
+        let programa = [];
+        try { programa = JSON.parse(localStorage.getItem("programaMisa") || "[]"); } catch(e){}
+        if (!programa || programa.length === 0) {
+            alert("El repertorio está vacío. Agregá canciones antes de descargar.");
+            return;
+        }
+
+        const nombreRep = (localStorage.getItem("programaMisaNombre") || "Repertorio").trim() || "Repertorio";
+        let notasGlobales = {};
+        try { notasGlobales = JSON.parse(localStorage.getItem("cancionero_notas") || "{}"); } catch(e){}
+
+        let cancionesHTML = "";
+
+        for (let i = 0; i < programa.length; i++) {
+            const item = programa[i];
+            try {
+                const resp = await fetch(item.cancion);
+                if (!resp.ok) continue;
+                const html = await resp.text();
+                const parser = new DOMParser();
+                const doc = parser.parseFromString(html, 'text/html');
+
+                const claveNormal = (item.cancion || "").replace(/^\/?cancionerobenja\//, "").replace(/^\/+/, "");
+                const notaRaw = (item.nota !== undefined && item.nota !== "") ? item.nota : (notasGlobales[claveNormal] || notasGlobales[item.cancion] || notasGlobales["/" + claveNormal] || "");
+                let arrayNotas = [];
+                if (Array.isArray(notaRaw)) {
+                    arrayNotas = notaRaw;
+                } else if (typeof notaRaw === "string" && notaRaw.trim()) {
+                    arrayNotas = [{ lineIndex: -1, texto: notaRaw.trim() }];
+                }
+
+                const $pre = $(doc.querySelector('#letra') || doc.querySelector('pre'));
+                let contenidoCancion = "";
+
+                if ($pre.length > 0) {
+                    if (typeof $pre.transpose === 'function') {
+                        $pre.transpose();
+                    }
+                    if (item.tono && typeof window.transponerElementoPre === 'function') {
+                        window.transponerElementoPre($pre, item.tono);
+                    }
+
+                    const rawHtml = $pre.html();
+                    const lines = rawHtml.split('\n');
+
+                    if (tipo === 'acordes') {
+                        const outLines = [];
+                        for (let l = 0; l < lines.length; l++) {
+                            const notasDeLinea = arrayNotas.filter(n => {
+                                const idx = (n.lineIndex !== undefined && n.lineIndex !== null) ? n.lineIndex : -1;
+                                return (idx === l) || (l === 0 && idx < 0);
+                            });
+                            notasDeLinea.forEach(n => {
+                                const t = (n.texto || "").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+                                outLines.push(`<span style="background:#fef3c7; border:1px solid #f59e0b; border-left:4px solid #d97706; padding:3pt 6pt; margin:4pt 0; font-family:sans-serif; font-size:9.5pt; color:#78350f; display:block;"><b>📌 NOTA:</b> ${t}</span>`);
+                            });
+                            outLines.push(lines[l].replace(/<span class="c">([^<]+)<\/span>/g, '<span style="color:#c00000; font-weight:bold;">$1</span>'));
+                        }
+                        contenidoCancion = outLines.join('\n');
+                    } else {
+                        const textLines = [];
+                        for (let l = 0; l < lines.length; l++) {
+                            const notasDeLinea = arrayNotas.filter(n => {
+                                const idx = (n.lineIndex !== undefined && n.lineIndex !== null) ? n.lineIndex : -1;
+                                return (idx === l) || (l === 0 && idx < 0);
+                            });
+                            notasDeLinea.forEach(n => {
+                                const t = (n.texto || "").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+                                textLines.push(`<span style="background:#fef3c7; border:1px solid #f59e0b; border-left:4px solid #d97706; padding:3pt 6pt; margin:4pt 0; font-family:sans-serif; font-size:9.5pt; color:#78350f; display:block;"><b>📌 NOTA:</b> ${t}</span>`);
+                            });
+
+                            const line = lines[l];
+                            if (typeof window.isChordLine === 'function' && !window.isChordLine(line)) {
+                                let clean = line.replace(/<[^>]*>/g, '').replace(/&nbsp;/g, ' ').replace(/\s+$/, '');
+                                textLines.push(clean);
+                            }
+                        }
+                        contenidoCancion = textLines.join('\n').replace(/\n{3,}/g, '\n\n').trim();
+                    }
+                }
+
+                const saltoPagina = (i < programa.length - 1) ? '<br clear="all" style="mso-special-character:line-break; page-break-before:always">' : '';
+
+                cancionesHTML += `
+                    <div class="cancion-bloque">
+                        <h2 style="color:#0A2846; text-align:center; font-size:14pt; margin-top:20pt; margin-bottom:3pt; page-break-after:avoid;">${item.nombre}</h2>
+                        <div style="text-align:center; font-size:10pt; color:#555555; margin-bottom:8pt;">
+                            Sección: <b>${item.seccion}</b> · Tono: <b>${item.tono}</b> · <b>${item.capo ? 'Capo ' + item.capo : 'Sin Capo'}</b>
+                        </div>
+                        <pre style="font-family:'Consolas','Courier New',monospace; font-size:10pt; line-height:1.25; margin-top:5pt; margin-bottom:20pt; white-space:pre-wrap;">${contenidoCancion}</pre>
+                    </div>
+                    ${saltoPagina}
+                `;
+            } catch (e) {
+                console.error("Error al procesar canción para Word:", e);
+            }
+        }
+
+        const docHTML = `
+            <html xmlns:o='urn:schemas-microsoft-com:office:office' xmlns:w='urn:schemas-microsoft-com:office:word' xmlns='http://www.w3.org/TR/REC-html40'>
+            <head>
+              <meta charset='utf-8'>
+              <title>${nombreRep}</title>
+              <!--[if gte mso 9]>
+              <xml>
+                <w:WordDocument>
+                  <w:View>Print</w:View>
+                  <w:Zoom>100</w:Zoom>
+                  <w:DoNotOptimizeForBrowser/>
+                </w:WordDocument>
+              </xml>
+              <![endif]-->
+              <style>
+                @page { size: A4; margin: 1.5cm; }
+                body { font-family: Arial, sans-serif; font-size: 11pt; color: #000000; }
+                h1 { font-size: 18pt; color: #0A2846; text-align: center; margin-bottom: 4pt; }
+                .subtitulo-doc { text-align: center; font-size: 10.5pt; color: #666666; margin-bottom: 20pt; }
+              </style>
+            </head>
+            <body>
+              <h1>${nombreRep}</h1>
+              <div class="subtitulo-doc">Cancionero Schoenstatt · ${new Date().toLocaleDateString('es-AR')}</div>
+              <hr style="border:none; border-top:1.5pt solid #2A9D8F; margin-bottom:20pt;">
+              ${cancionesHTML}
+            </body>
+            </html>
+        `;
+
+        const blob = new Blob(['\ufeff' + docHTML], { type: 'application/msword;charset=utf-8' });
+        const link = document.createElement('a');
+        link.href = URL.createObjectURL(blob);
+        const limpioNombre = nombreRep.replace(/[^a-zA-Z0-9áéíóúÁÉÍÓÚñÑ\s-_]/g, '');
+        link.download = limpioNombre + (tipo === 'acordes' ? ' (Con Acordes).doc' : ' (Solo Texto).doc');
+        document.body.appendChild(link);
+        link.click();
+        document.body.removeChild(link);
+    };
+    window.descargarWordRepertorio = window.exportarRepertorioCompletoWord;
+
     window.descargarCancionWord = function(tipo) {
+        if (esPaginaPrograma) {
+            window.exportarRepertorioCompletoWord(tipo);
+            return;
+        }
         window.cerrarModalImprimirCancion();
         var tituloCancion = (document.querySelector("h1") ? document.querySelector("h1").textContent : document.title.split("-")[0]).trim();
         var $pre = $('#letra');

@@ -1,5 +1,5 @@
 // Número de versión de la copia guardada en el celular.
-const CACHE_NAME = 'cancionero-v62';
+const CACHE_NAME = 'cancionero-v68';
 
 // LA LISTA GIGANTE (Acá tenés que poner TODO)
 const urlsToCache = [
@@ -509,6 +509,20 @@ const urlsToCache = [
 '/cancionerobenja/vive-dios/and-we-go.html',
 '/cancionerobenja/vive-dios/ahi-vino-jesus.html',
 '/cancionerobenja/vive-dios/maria-te-quiero-cantar.html',
+
+'/cancionerobenja/amor-hecho-niño/como-caminar-de-nuevo.html',
+'/cancionerobenja/amor-hecho-niño/amor-hecho-niño.html',
+'/cancionerobenja/amor-hecho-niño/maria-de-mi-santuario.html',
+'/cancionerobenja/amor-hecho-niño/amigo-del-alma.html',
+'/cancionerobenja/amor-hecho-niño/te-lo-ofrezco-todo.html',
+'/cancionerobenja/amor-hecho-niño/luz-de-maria.html',
+'/cancionerobenja/amor-hecho-niño/oracion.html',
+'/cancionerobenja/amor-hecho-niño/ha-resucitado.html',
+'/cancionerobenja/amor-hecho-niño/tierna-madre-fiel.html',
+'/cancionerobenja/amor-hecho-niño/eres-bueno.html',
+'/cancionerobenja/amor-hecho-niño/todo-tuyo-soy.html',
+'/cancionerobenja/amor-hecho-niño/sobre-la-ultima-estrella.html',
+'/cancionerobenja/amor-hecho-niño/compañera-de-mi-vida.html',
 
 // 5. Librerías externas
   'https://ajax.googleapis.com/ajax/libs/jquery/1.11.3/jquery.min.js',

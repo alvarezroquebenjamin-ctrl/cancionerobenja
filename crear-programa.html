@@ -77,7 +77,7 @@
       <button id="programa-full" class="btn btn-outline-primary mb-3">Programa full (con acordes)</button>
       <button id="programa-acordes" class="btn btn-outline-primary mb-3">Lista canciones (con acordes)</button>
       <button id="programa-texto" class="btn btn-outline-primary mb-3">Lista canciones (sólo texto)</button>
-      <button id="btn-imprimir-repertorio" class="btn btn-outline-primary mb-3">🖨️ Imprimir / Guardar PDF</button>
+      <button id="btn-imprimir-repertorio" class="btn btn-outline-primary mb-3">🖨️ Imprimir / Guardar</button>
       <button id="compartir-programa" class="btn btn-outline-primary mb-3">Compartir listado</button>
     </div>
 
@@ -1088,9 +1088,11 @@
           let contenidoCancion = "";
 
           if ($pre.length > 0) {
-            if (item.tono) $pre.attr('data-key', item.tono);
             if (typeof $pre.transpose === 'function') {
               $pre.transpose();
+            }
+            if (item.tono && typeof window.transponerElementoPre === 'function') {
+              window.transponerElementoPre($pre, item.tono);
             }
 
             const rawHtml = $pre.html();

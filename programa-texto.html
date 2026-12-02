@@ -19,6 +19,7 @@
   <script src="scripts/cancionero.js"></script>
   <style>
     @media print {
+      #modal-imprimir-opciones,
       #nav-placeholder, nav, .navbar, .no-print,
       #super-menu-container, #menu-trigger, #menu-content,
       button, .btn {
@@ -101,12 +102,53 @@
 
   <div class="text-center mt-4 mb-2 no-print d-flex justify-content-center align-items-center gap-3 flex-wrap">
     <span id="nombre-repertorio-badge" class="badge rounded-pill border px-3 py-2" style="font-size: 14px; font-weight: 700; color: #2A9D8F !important; background: rgba(42, 157, 143, 0.08);">📁 Repertorio</span>
-    <button type="button" class="btn btn-sm btn-outline-secondary rounded-pill px-3 py-1 fw-bold" onclick="window.print()" title="Imprimir o exportar como PDF">
-      🖨️ Imprimir / Guardar PDF
+    <button type="button" class="btn btn-sm btn-outline-secondary rounded-pill px-3 py-1 fw-bold" onclick="abrirModalImprimir()" title="Descargar repertorio o imprimir">
+      🖨️ Imprimir / Descargar
     </button>
     <div class="form-check form-switch d-inline-flex align-items-center gap-1 m-0">
       <input class="form-check-input" type="checkbox" id="toggle-2-columnas" style="cursor:pointer;" onchange="cambiarModoColumnas(this.checked)">
       <label class="form-check-label small fw-bold" for="toggle-2-columnas" style="cursor:pointer;" title="Al imprimir, organiza la letra en 2 columnas para ahorrar papel">📑 2 Columnas</label>
+    </div>
+  </div>
+
+  <!-- Modal Elegir Formato de Impresión / PDF / Word -->
+  <div id="modal-imprimir-opciones" class="position-fixed top-0 start-0 w-100 h-100 justify-content-center align-items-center p-3" style="display:none; background:rgba(0,0,0,0.6); z-index:10000;">
+    <div class="card p-4 rounded-4 shadow-lg text-start" style="max-width:440px; width:100%; border:2px solid #2A9D8F; background:#fff;">
+      <div class="d-flex justify-content-between align-items-center mb-2">
+        <h5 class="fw-bold mb-0" style="color:#2A9D8F;">🖨️ Imprimir / Descargar Repertorio</h5>
+        <button type="button" class="btn-close" onclick="cerrarModalImprimir()"></button>
+      </div>
+      <p class="text-muted small mb-3">Elegí qué versión querés exportar o imprimir:</p>
+      <div class="form-check form-switch mb-3 text-start ps-4">
+        <input class="form-check-input" type="checkbox" id="check-print-2cols" style="cursor:pointer;">
+        <label class="form-check-label small fw-bold" for="check-print-2cols" style="cursor:pointer;">
+          📑 Modo 2 columnas (Ahorro de papel)
+        </label>
+      </div>
+      <div class="small fw-bold text-muted mb-2">📥 Imprimir / Guardar en PDF:</div>
+      <div class="d-grid gap-2 mb-3">
+        <button type="button" class="btn btn-outline-primary text-center p-2 rounded-3" onclick="imprimirVersion('texto')">
+          <div class="fw-bold fs-6">📄 Sólo texto (PDF / Imprimir)</div>
+        </button>
+        <button type="button" class="btn btn-outline-primary text-center p-2 rounded-3" onclick="imprimirVersion('acordes')">
+          <div class="fw-bold fs-6">🎸 Con acordes (PDF / Imprimir)</div>
+        </button>
+
+        <div class="mt-3 pt-2 border-top">
+          <div class="small fw-bold text-muted mb-2">📥 Descargar editable para Word:</div>
+          <div class="d-grid gap-2">
+            <button type="button" class="btn btn-outline-primary text-center p-2 rounded-3" style="border-color:#2b579a; color:#2b579a;" onclick="descargarWordRepertorio('acordes')">
+              <div class="fw-bold fs-6">📝 Descargar Word (.doc) con acordes</div>
+            </button>
+            <button type="button" class="btn btn-outline-primary text-center p-2 rounded-3" style="border-color:#2b579a; color:#2b579a;" onclick="descargarWordRepertorio('texto')">
+              <div class="fw-bold fs-6">📄 Descargar Word (.doc) sólo texto</div>
+            </button>
+          </div>
+        </div>
+      </div>
+      <div class="d-flex justify-content-end">
+        <button type="button" class="btn btn-outline-secondary btn-sm fw-bold px-3" onclick="cerrarModalImprimir()">Cancelar</button>
+      </div>
     </div>
   </div>
 
@@ -122,6 +164,38 @@
       document.getElementById('nombre-repertorio-badge').textContent = '📁 ' + nombreRepertorioActivo;
     }
 
+    window.abrirModalImprimir = function() {
+      const modal = document.getElementById("modal-imprimir-opciones");
+      if (modal) {
+        const chk = document.getElementById("check-print-2cols");
+        if (chk) chk.checked = document.body.classList.contains("imprimir-2-columnas");
+        modal.style.display = "flex";
+      }
+    };
+    window.abrirModalImprimirCancion = window.abrirModalImprimir;
+
+    window.cerrarModalImprimir = function() {
+      const modal = document.getElementById("modal-imprimir-opciones");
+      if (modal) modal.style.display = "none";
+    };
+    window.cerrarModalImprimirCancion = window.cerrarModalImprimir;
+
+    window.imprimirVersion = function(tipo) {
+      const chkCols = document.getElementById("check-print-2cols");
+      const usar2Cols = chkCols && chkCols.checked;
+      cerrarModalImprimir();
+
+      if (tipo === 'texto') {
+        cambiarModoColumnas(usar2Cols);
+        const chkBarra = document.getElementById('toggle-2-columnas');
+        if (chkBarra) chkBarra.checked = usar2Cols;
+        window.print();
+      } else {
+        const urlParams = usar2Cols ? "?print=1&cols=2" : "?print=1";
+        window.open("programa-acordes.html" + urlParams, "_blank");
+      }
+    };
+
     function cambiarModoColumnas(activo) {
       if (activo) {
         document.body.classList.add('imprimir-2-columnas');
@@ -131,6 +205,15 @@
         localStorage.setItem('cancionero_print_2cols', 'false');
       }
     }
+
+    window.descargarWordRepertorio = function(tipo) {
+      cerrarModalImprimir();
+      if (typeof window.exportarRepertorioCompletoWord === 'function') {
+        window.exportarRepertorioCompletoWord(tipo);
+      } else {
+        alert("Cargando herramientas de exportación, por favor reintentá en un segundo...");
+      }
+    };
 
     const urlParamsCols = new URLSearchParams(window.location.search);
     const prefCols = urlParamsCols.get('cols') === '2' || localStorage.getItem('cancionero_print_2cols') === 'true';
